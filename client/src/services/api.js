@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const baseURL = "http://localhost:4000";
+const baseURL = "https://singleserveai.onrender.com"; //http://localhost:4000
 export const api = axios.create({ baseURL });
 
 api.interceptors.request.use((config) => {
