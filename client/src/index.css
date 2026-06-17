@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-ink-950 text-slate-200 font-sans antialiased;
+  background-image:
+    radial-gradient(1200px 600px at 80% -10%, rgba(94, 234, 212, 0.08), transparent),
+    radial-gradient(900px 500px at -10% 110%, rgba(94, 234, 212, 0.04), transparent);
+}
+
+.card { @apply bg-ink-900/80 border border-ink-700 rounded-xl backdrop-blur; }
+.btn  { @apply inline-flex items-center gap-2 px-3 py-2 rounded-md text-sm font-medium transition; }
+.btn-primary { @apply btn bg-accent text-ink-950 hover:bg-accent-muted; }
+.btn-ghost   { @apply btn border border-ink-700 text-slate-200 hover:bg-ink-800; }
+.kbd  { @apply font-mono text-[11px] px-1.5 py-0.5 rounded border border-ink-700 bg-ink-800 text-slate-400; }
+.chip { @apply inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full border; }
